@@ -1,0 +1,31 @@
+add a "brain" to the creatures
+things to remember will be here, such as the location of food it wants, or who its related to
+
+add forgetfulness gene
+this gene will be a percent that it has to forget a random memeory every second
+
+add mating and sexual reproduction with gene mixing 
+
+add a wanting to mate "mood" to creatures, if a creature is old enough and has enough energy, they have a chance (dictated by their chance to mate gene) to want to mate for the duration of 1 second (one age cycle)
+
+2 specimen can mate if they both meet these requirements: enough energy, are old enough, and both are currenltly wanting to mate
+
+add rare mutations during life
+
+add common mutations during reproduction
+
+add energy, energy is gotten from food, and lost from exertion (moving, mating)
+
+add a sleep gene, not all will have it to start with but we will see if sleep gets selected for or not 
+
+sleep gene will restore a ton of energy but make the creature very hungry
+
+add vital functions to vitals (sleepiness in species that sleep, hunger in all species)
+
+after all this we just hope natural selection "kicks in" and works
+
+it should just happen on its own if this is "accurate" enough
+
+
+add negative genes and see if NS makes these genes go away over time 
+(things like much faster energy use, small stomach, really low chance to mate)
